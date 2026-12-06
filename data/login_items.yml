@@ -1,0 +1,57 @@
+- name: Activity Monitor
+  path: /System/Applications/Utilities/Activity Monitor.app
+  hidden: false
+- name: Discord
+  path: /Applications/Discord.app
+  hidden: false
+- name: FigmaAgent
+  path: /Users/5ouma/Library/Application Support/Figma/FigmaAgent.app
+  hidden: false
+- name: Fuwari
+  path: /Applications/Fuwari.app
+  hidden: false
+- name: Gitify
+  path: /Applications/Gitify.app
+  hidden: false
+- name: Google Drive
+  path: /Applications/Google Drive.app
+  hidden: false
+- name: Hammerspoon
+  path: /Applications/Hammerspoon.app
+  hidden: false
+- name: HandyPalette
+  path: /Applications/HandyPalette.app
+  hidden: false
+- name: Ice
+  path: /Applications/Ice.app
+  hidden: false
+- name: Itsycal
+  path: /Applications/Itsycal.app
+  hidden: false
+- name: JiBA
+  path: /Applications/JiBA.app
+  hidden: false
+- name: LINE
+  path: /Applications/LINE.app
+  hidden: false
+- name: Notion
+  path: /Applications/Notion.app
+  hidden: false
+- name: Raycast
+  path: /Applications/Raycast.app
+  hidden: false
+- name: RunCat
+  path: /Applications/RunCat.app
+  hidden: false
+- name: Slack
+  path: /Applications/Slack.app
+  hidden: false
+- name: Spark Desktop
+  path: /Applications/Spark Desktop.app
+  hidden: false
+- name: Speedtest
+  path: /Applications/Speedtest.app
+  hidden: false
+- name: TickTick
+  path: /Applications/TickTick.app
+  hidden: false

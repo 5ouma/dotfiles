@@ -351,12 +351,12 @@ restoreAppShortcuts() {
 } && run 'restoreAppShortcuts' '## ⌨️ Restore App Shortcuts' true
 
 restoreLoginItems() {
-  if (! has mli || mli check --file="$data/login_items.json" &>/dev/null || ! shouldProceed); then
+  if (! has mli || mli check --file="$data/login_items.yml" &>/dev/null || ! shouldProceed); then
     skip
   fi
 
   # shellcheck disable=SC2016
-  gum run 'Running `mli load`...' -- mli load --file="$data/login_items.json"
+  gum run 'Running `mli load`...' -- mli load --file="$data/login_items.yml"
 } && run 'restoreLoginItems' '## 📑 Restore Login Items' true
 
 
