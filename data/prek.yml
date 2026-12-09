@@ -78,7 +78,7 @@ repos:
         entry: shellcheck
         language: golang
         additional_dependencies:
-          - github.com/wasilibs/go-shellcheck/cmd/shellcheck@4e7020840c303923eb1ab846fc446d77be892570 # frozen: v0.11.1
+          - github.com/wasilibs/go-shellcheck/cmd/shellcheck@767a7e958b724863f7d32f86b9faed855be69f51 # frozen: v0.12.0
         types: [shell]
         args: [-e, "SC1071,SC1072,SC1073,SC1090,SC1091,SC2015,SC2148,SC2154"]
         stages: [pre-commit]
