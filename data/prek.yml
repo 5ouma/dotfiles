@@ -92,7 +92,7 @@ repos:
         stages: [commit-msg]
 
   - repo: https://github.com/5ouma/utils
-    rev: 1e7a66fb00da1446aa2ac2610ac9cf025c8aa93f # frozen: v0.13.3
+    rev: 81ee1d3bf9b614b97e1c36284e0d6f20a618f42f # frozen: v0.14.0
     hooks:
       - id: upload-git-commit-notion
         stages: [pre-push]
