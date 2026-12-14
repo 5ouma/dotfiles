@@ -64,7 +64,7 @@ repos:
         stages: [pre-commit]
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: f7e6fa466cc81d217cebd9725d3cabd2a98b9cf7 # frozen: v0.4.0
+    rev: 0bed07a4161aeba394138efd3aa7ff0eb1e21e99 # frozen: v0.4.1
     hooks:
       - id: rumdl
         args: [--fail-on, warning, --disable, "MD013,MD024,MD033,MD036"]
