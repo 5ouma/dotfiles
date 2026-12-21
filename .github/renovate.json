@@ -24,6 +24,13 @@
     {
       "customType": "regex",
       "managerFilePatterns": ["data/prek.yml"],
+      "matchStrings": ["cli:(?<depName>[^:]+):(?<currentValue>[0-9]+\\.[0-9]+\\.[0-9]+)"],
+      "datasourceTemplate": "crate",
+      "versioningTemplate": "cargo"
+    },
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["data/prek.yml"],
       "matchStrings": [
         "github\\.com/(?<depName>[^/]+/[^\\s/]+)(?:/[^@]+)?@(?<currentDigest>[0-9a-f]{40}) # frozen: (?<currentValue>v[0-9]+\\.[0-9]+\\.[0-9]+)"
       ],

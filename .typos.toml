@@ -1,6 +1,7 @@
 [default.extend-identifiers]
 OnyX = "OnyX"
 edn = "edn"
+arbitre = "arbitre"
 
 [default.extend-words]
 BA = "BA"

@@ -44,10 +44,17 @@ repos:
       - id: betterleaks
         stages: [pre-commit]
 
-  - repo: https://github.com/jdx/jactionlint
-    rev: a802612e0846e690cda57bfdd3113b53cf4683a2 # frozen: v2.7.2
+  - repo: local
     hooks:
-      - id: jactionlint-shellcheck
+      - id: arbitre
+        name: Lint GitHub Actions files
+        description: Lint, fix and run your workflows before you push
+        language: rust
+        entry: arbitre
+        additional_dependencies:
+          - cli:arbitre:3.1.0
+        types: [yaml]
+        files: ^(\.github/workflows/|(.*/)?action\.ya?ml$)
         args:
           - --profile=pedantic
           - --online=strict
