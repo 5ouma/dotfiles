@@ -1,5 +1,6 @@
 [core]
   attributesfile = ~/.config/git/attributes
+  editor = meteor -e
 [sequence]
   editor = interactive-rebase-tool
 
