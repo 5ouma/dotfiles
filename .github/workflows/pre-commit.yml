@@ -24,5 +24,3 @@ jobs:
         with:
           config: data/prek.yml
           token: ${{ secrets.GITHUB_TOKEN }}
-        env:
-          PREK_SKIP: op-launcher
