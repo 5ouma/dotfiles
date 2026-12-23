@@ -62,7 +62,7 @@ repos:
         stages: [pre-commit]
 
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 1b87d39eec8be152c968f28684ba9e4e905bca24 # frozen: 45.41.3
+    rev: 18e9c5d521df9f8c95299f2e20c9407d2e6074e9 # frozen: 45.41.4
     hooks:
       - id: renovate-config-validator
         language: bun
