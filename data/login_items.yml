@@ -52,6 +52,9 @@
 - name: Speedtest
   path: /Applications/Speedtest.app
   hidden: false
+- name: Tailscale
+  path: /Applications/Tailscale.app
+  hidden: false
 - name: TickTick
   path: /Applications/TickTick.app
   hidden: false
