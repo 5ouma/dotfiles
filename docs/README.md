@@ -185,7 +185,7 @@ sheldon add powerlevel10k --github romkatv/powerlevel10k --apply source
 
 ### 🖌 Terminal Editor: [`Vim`](https://www.vim.org)
 
-#### 🚀 Plugin Manager: [`Jetpack`](https://github.com/5ouma/vim-jetpack)
+#### 🚀 Plugin Manager: [`Jetpack`](https://github.com/tani/vim-jetpack)
 
 ```sh
 curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}/vim/pack/jetpack/opt/vim-jetpack/plugin/jetpack.vim" --create-dirs https://raw.githubusercontent.com/tani/vim-jetpack/main/plugin/jetpack.vim
